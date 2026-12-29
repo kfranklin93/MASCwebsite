@@ -216,13 +216,9 @@ const ContactForm = () => {
     { value: "ambetter", label: "Ambetter" },
     { value: "amerigroup", label: "Amerigroup" },
     { value: "bluecross", label: "Blue Cross Blue Shield" },
-    { value: "caresource", label: "Care Source" },
-    { value: "cigna", label: "Cigna" },
-    { value: "humana", label: "Humana" },
     { value: "medicaid", label: "Medicaid" },
     { value: "medicare", label: "Medicare" },
     // { value: "peachstate", label: "Peach State Health Plan" },
-    { value: "unitedhealthcare", label: "UnitedHealthcare" },
     // { value: "other", label: "Other" },
   ];
 
